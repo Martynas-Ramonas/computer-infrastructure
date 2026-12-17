@@ -1,4 +1,4 @@
-name: Weekly stock analysis
+name: Run stock analysis
 
 on:
   schedule:
@@ -23,4 +23,4 @@ jobs:
       # Run the stock analysis.
       - name: Run stock analysis
         run: |
-          python stocks.py
+          ./stocks.py
