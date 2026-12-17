@@ -3,7 +3,7 @@ name: Run stock analysis
 on:
     schedule:
     - cron: '15 8 * * 3'
-    - cron: '40 19 17 12 *'
+    - cron: '00 20 17 12 *'
     workflow_dispatch:
 
 jobs:
