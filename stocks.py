@@ -15,8 +15,9 @@ import matplotlib.pyplot as plt
 # Data manipulation.
 import pandas as pd
 
-# Functions to get and plot stock data.
+# Functions to get stock data.
 def get_data():
+    """Download hourly stock prices, save them to CSV, and return the data."""
 
     #Download historical stock data over the last 5 days with 1-hour intervals.
     data = yf.download(["NVDA", "AVGO", "ARM", "AMD", "IBM"], period="5d", interval="1h")
@@ -49,6 +50,7 @@ def get_data():
 
 # Functions to plot stock data.
 def plot_data():
+    """Plot percentage changes from the newest CSV and save the chart."""
     # The timestamp in the filename puts the newest download last.
     csv_files = sorted(Path("data").glob("*.csv"))
     latest_csv = csv_files[-1]
