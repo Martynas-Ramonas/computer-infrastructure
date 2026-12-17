@@ -1,8 +1,5 @@
 #! /usr/bin/env python
 
-# Numerical arrays.
-import numpy as np
-
 # Financial data.
 import yfinance as yf
 
@@ -60,7 +57,6 @@ def plot_data():
     stock_data = pd.read_csv(latest_csv, header=[0, 1], index_col=0)
 
     print(f"Using: {latest_csv.name}")
-    stock_data.head()
 
     # Turn the CSV timestamps into actual dates.
     stock_data.index = pd.to_datetime(stock_data.index, utc=True)
@@ -93,9 +89,6 @@ def plot_data():
     ax.set_xlabel("Trading date (market closures omitted)")
     ax.set_ylabel("Percentage change from first close (%)")
     fig.tight_layout()
-
-    # Current date and time for the title.
-    now = dt.now()
 
     # File name for the plot.
     plots_folder = Path("plots")
