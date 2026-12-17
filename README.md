@@ -12,9 +12,12 @@ Everything needed to run this notebook is included in this repository.
 
 ## Running the notebook
 
-1. Clone the repository using [Git](https://git-scm.com/).
+1. Clone the repository using [Git](https://git-scm.com/) and open the project folder:
+
+   ```bash
    git clone https://github.com/Martynas-Ramonas/computer-infrastructure.git
    cd computer-infrastructure
+   ```
 2. Make sure you have [Python](https://www.python.org/) installed. 
    An easy way to get Python is to use [uv](https://docs.astral.sh/uv/) or [Anaconda](https://www.anaconda.com/download).
 3. Install the required packages: 
