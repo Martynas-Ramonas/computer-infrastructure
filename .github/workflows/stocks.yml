@@ -1,0 +1,26 @@
+name: Weekly stock analysis
+
+on:
+  schedule:
+    - cron: '15 8 * * 3'
+  workflow_dispatch:
+
+jobs:
+  stock-analysis:
+    runs-on: ubuntu-latest
+    steps:
+      # Checkout the repository.
+      - uses: actions/checkout@v6
+      # Set up Python.
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      # Install dependencies.
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+      # Run the stock analysis.
+      - name: Run stock analysis
+        run: |
+          python stocks.py
