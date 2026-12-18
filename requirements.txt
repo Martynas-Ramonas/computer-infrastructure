@@ -1,4 +1,11 @@
+# Draw and save the stock charts.
 matplotlib
+
+# Read the CSV and calculate percentage changes.
 pandas
+
+# Download hourly stock prices from Yahoo Finance.
 yfinance
-notebook   
+
+# Open and run problems.ipynb locally.
+notebook
